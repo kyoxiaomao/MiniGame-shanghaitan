@@ -1,0 +1,52 @@
+{
+  "id": "act_01_01",
+  "commands": [
+    {
+      "type": "bg",
+      "res": "bg_jietou"
+    },
+    {
+      "type": "bgm",
+      "res": "bgm_jietou"
+    },
+    {
+      "type": "say",
+      "speaker": "旁白",
+      "text": "一九四七年,深秋,上海滩。"
+    },
+    {
+      "type": "say",
+      "speaker": "旁白",
+      "text": "寒风卷着报童的吆喝声灌进弄堂。你裹紧单衣,肚子咕噜噜地响。"
+    },
+    {
+      "type": "say",
+      "speaker": "石头",
+      "text": "今天,得弄到吃的。"
+    },
+    {
+      "type": "say",
+      "speaker": "玩法",
+      "text": "每天有 晨·午·暮·夜 四个时辰可以行动,夜里结算口粮。每晚要吃掉 3 个馒头——馒头见底,人就撑不住了。",
+      "sys": true
+    },
+    {
+      "type": "choice",
+      "prompt": "清晨,去哪儿讨生活?",
+      "options": [
+        {
+          "text": "去码头扛麻包",
+          "jump": "act_01_02"
+        },
+        {
+          "text": "沿街捡烟头",
+          "jump": "act_01_03"
+        },
+        {
+          "text": "蹲墙根晒太阳",
+          "jump": "act_01_04"
+        }
+      ]
+    }
+  ]
+}

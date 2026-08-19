@@ -1,0 +1,35 @@
+{
+  "id": "act_02_12",
+  "commands": [
+    {
+      "type": "bg",
+      "res": "bg_yexiang"
+    },
+    {
+      "type": "bgm",
+      "res": "bgm_yexiang"
+    },
+    {
+      "type": "say",
+      "speaker": "旁白",
+      "text": "桥洞今晚格外静,只有江水拍岸。"
+    },
+    {
+      "type": "say",
+      "speaker": "旁白",
+      "text": "早睡早起,省一顿是一顿。"
+    },
+    {
+      "type": "say",
+      "speaker": "石头",
+      "text": "省一顿,就多撑一天。"
+    },
+    {
+      "type": "advancePeriod"
+    },
+    {
+      "type": "jump",
+      "to": "act_02_14"
+    }
+  ]
+}

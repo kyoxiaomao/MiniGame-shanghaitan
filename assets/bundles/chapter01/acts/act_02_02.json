@@ -1,0 +1,40 @@
+{
+  "id": "act_02_02",
+  "commands": [
+    {
+      "type": "bg",
+      "res": "bg_dangpu"
+    },
+    {
+      "type": "bgm",
+      "res": "bgm_dangpu"
+    },
+    {
+      "type": "say",
+      "speaker": "朝奉",
+      "text": "破棉袄一件,作价三个馒头钱。爱当不当。"
+    },
+    {
+      "type": "say",
+      "speaker": "旁白",
+      "text": "棉袄换成了馒头。这个冬天,会更冷。"
+    },
+    {
+      "type": "say",
+      "speaker": "石头",
+      "text": "棉袄没了,馒头有了……这买卖,说不清亏不亏。"
+    },
+    {
+      "type": "foodChange",
+      "amount": 3,
+      "reason": "押了棉袄"
+    },
+    {
+      "type": "advancePeriod"
+    },
+    {
+      "type": "jump",
+      "to": "act_02_05"
+    }
+  ]
+}

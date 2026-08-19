@@ -1,0 +1,37 @@
+{
+  "id": "act_01_16",
+  "commands": [
+    {
+      "type": "bg",
+      "res": "bg_yetan"
+    },
+    {
+      "type": "bgm",
+      "res": "bgm_yetan"
+    },
+    {
+      "type": "say",
+      "speaker": "旁白",
+      "text": "夜摊的煤油灯,在风里一晃一晃。"
+    },
+    {
+      "type": "say",
+      "speaker": "王老板",
+      "text": "小囡,帮我看住摊子,收了摊,给你半个馒头当工钱。"
+    },
+    {
+      "type": "foodChange",
+      "amount": 1,
+      "reason": "夜摊帮工"
+    },
+    {
+      "type": "say",
+      "speaker": "旁白",
+      "text": "夜风冷,手心里那半个馒头却是热的。"
+    },
+    {
+      "type": "jump",
+      "to": "act_01_13"
+    }
+  ]
+}

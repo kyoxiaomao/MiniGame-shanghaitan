@@ -1,0 +1,32 @@
+{
+  "id": "act_01_07",
+  "commands": [
+    {
+      "type": "say",
+      "speaker": "旁白",
+      "text": "破碗一举,头一低,喉咙发紧。"
+    },
+    {
+      "type": "say",
+      "speaker": "老先生",
+      "text": "小囡,拿去吧,买个馒头。"
+    },
+    {
+      "type": "say",
+      "speaker": "旁白",
+      "text": "一枚铜板落进破碗,叮当一响。"
+    },
+    {
+      "type": "foodChange",
+      "amount": 1,
+      "reason": "讨来一枚铜板"
+    },
+    {
+      "type": "advancePeriod"
+    },
+    {
+      "type": "jump",
+      "to": "act_01_09"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "act_02_07",
+  "commands": [
+    {
+      "type": "say",
+      "speaker": "旁白",
+      "text": "晚报一摞,油墨味呛鼻子。"
+    },
+    {
+      "type": "say",
+      "speaker": "旁白",
+      "text": "你抱着一摞晚报一路小跑,报馆账房赏了一个铜板。"
+    },
+    {
+      "type": "say",
+      "speaker": "石头",
+      "text": "一个铜板两个铜板,馒头就是这么来的。"
+    },
+    {
+      "type": "foodChange",
+      "amount": 1,
+      "reason": "送报工钱"
+    },
+    {
+      "type": "advancePeriod"
+    },
+    {
+      "type": "jump",
+      "to": "act_02_09"
+    }
+  ]
+}

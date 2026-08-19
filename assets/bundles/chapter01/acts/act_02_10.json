@@ -1,0 +1,32 @@
+{
+  "id": "act_02_10",
+  "commands": [
+    {
+      "type": "say",
+      "speaker": "屠户",
+      "text": "案板刮干净,油水下脚随你舀!"
+    },
+    {
+      "type": "say",
+      "speaker": "旁白",
+      "text": "你刮下一碗油汪汪的下脚料,香得直眯眼。"
+    },
+    {
+      "type": "say",
+      "speaker": "石头",
+      "text": "油水下脚浇在菜叶上,就是荤腥。"
+    },
+    {
+      "type": "foodChange",
+      "amount": 2,
+      "reason": "油水下脚"
+    },
+    {
+      "type": "advancePeriod"
+    },
+    {
+      "type": "jump",
+      "to": "act_02_14"
+    }
+  ]
+}

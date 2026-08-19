@@ -1,0 +1,31 @@
+{
+  "id": "act_01_06",
+  "commands": [
+    {
+      "type": "say",
+      "speaker": "旁白",
+      "text": "你说书听得入迷。散场时,茶客们闲聊——"
+    },
+    {
+      "type": "say",
+      "speaker": "茶客",
+      "text": "听说闸北王家包子铺,正缺个老实的小学徒……"
+    },
+    {
+      "type": "say",
+      "speaker": "旁白",
+      "text": "你把“包子铺”三个字,牢牢记在了心里。"
+    },
+    {
+      "type": "setFlag",
+      "key": "knowJob"
+    },
+    {
+      "type": "advancePeriod"
+    },
+    {
+      "type": "jump",
+      "to": "act_01_09"
+    }
+  ]
+}

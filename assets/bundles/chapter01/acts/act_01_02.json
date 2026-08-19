@@ -1,0 +1,45 @@
+{
+  "id": "act_01_02",
+  "commands": [
+    {
+      "type": "bg",
+      "res": "bg_matou"
+    },
+    {
+      "type": "bgm",
+      "res": "bgm_matou"
+    },
+    {
+      "type": "say",
+      "speaker": "旁白",
+      "text": "码头上号子声震天,麻袋摞得比人还高。"
+    },
+    {
+      "type": "say",
+      "speaker": "工头",
+      "text": "小瘪三,也想扛包?麻袋角搭把手,赏你俩杂合馒头!"
+    },
+    {
+      "type": "say",
+      "speaker": "旁白",
+      "text": "你咬牙扛了三趟最沉的。肩头压出红印,手心磨得发烫。"
+    },
+    {
+      "type": "say",
+      "speaker": "石头",
+      "text": "俩馒头,今晚有着落了。"
+    },
+    {
+      "type": "foodChange",
+      "amount": 2,
+      "reason": "工钱换馒头"
+    },
+    {
+      "type": "advancePeriod"
+    },
+    {
+      "type": "jump",
+      "to": "act_01_05"
+    }
+  ]
+}

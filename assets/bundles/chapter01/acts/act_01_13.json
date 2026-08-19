@@ -1,0 +1,29 @@
+{
+  "id": "act_01_13",
+  "commands": [
+    {
+      "type": "bg",
+      "res": "bg_yexiang"
+    },
+    {
+      "type": "bgm",
+      "res": "bgm_yexiang"
+    },
+    {
+      "type": "say",
+      "speaker": "旁白",
+      "text": "夜深了。桥洞外,黄浦江上汽笛呜咽。"
+    },
+    {
+      "type": "say",
+      "speaker": "旁白",
+      "text": "火一堆堆熄了,只剩月色和江声。"
+    },
+    {
+      "type": "dayEnd",
+      "cost": 3,
+      "next": "act_02_01",
+      "fail": "act_01_f1"
+    }
+  ]
+}

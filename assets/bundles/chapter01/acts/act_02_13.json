@@ -1,0 +1,29 @@
+{
+  "id": "act_02_13",
+  "commands": [
+    {
+      "type": "bg",
+      "res": "bg_yexiang"
+    },
+    {
+      "type": "bgm",
+      "res": "bgm_yexiang"
+    },
+    {
+      "type": "say",
+      "speaker": "旁白",
+      "text": "第二夜。你把馒头数了三遍,才敢闭上眼。"
+    },
+    {
+      "type": "say",
+      "speaker": "旁白",
+      "text": "数来数去,日子就在指缝里漏。"
+    },
+    {
+      "type": "dayEnd",
+      "cost": 3,
+      "next": "act_03_01",
+      "fail": "act_02_f2"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "act_01_17",
+  "commands": [
+    {
+      "type": "bg",
+      "res": "bg_daocaodui"
+    },
+    {
+      "type": "bgm",
+      "res": "bgm_daocaodui"
+    },
+    {
+      "type": "say",
+      "speaker": "旁白",
+      "text": "稻草里有太阳晒过的味道。"
+    },
+    {
+      "type": "say",
+      "speaker": "旁白",
+      "text": "你把自己埋进稻草堆,听着江上汽笛,数着明天。"
+    },
+    {
+      "type": "say",
+      "speaker": "石头",
+      "text": "睡吧,明天的馒头,明天再想。"
+    },
+    {
+      "type": "jump",
+      "to": "act_01_13"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "id": "act_02_04",
+  "commands": [
+    {
+      "type": "bg",
+      "res": "bg_jishi"
+    },
+    {
+      "type": "bgm",
+      "res": "bgm_jishi"
+    },
+    {
+      "type": "say",
+      "speaker": "旁白",
+      "text": "菜场打烊,烂菜叶堆成小山。"
+    },
+    {
+      "type": "say",
+      "speaker": "旁白",
+      "text": "菜场收摊,你捡了一兜黄菜叶,蹲在墙角煮了半锅。"
+    },
+    {
+      "type": "say",
+      "speaker": "石头",
+      "text": "菜叶煮一煮,也能哄哄肚子。"
+    },
+    {
+      "type": "foodChange",
+      "amount": 1,
+      "reason": "一锅菜叶"
+    },
+    {
+      "type": "advancePeriod"
+    },
+    {
+      "type": "jump",
+      "to": "act_02_05"
+    }
+  ]
+}

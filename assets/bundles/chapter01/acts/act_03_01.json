@@ -1,0 +1,31 @@
+{
+  "id": "act_03_01",
+  "commands": [
+    {
+      "type": "bg",
+      "res": "bg_baozipu"
+    },
+    {
+      "type": "bgm",
+      "res": "bgm_baozipu"
+    },
+    {
+      "type": "say",
+      "speaker": "旁白",
+      "text": "第三天清晨。闸北的晨雾里,包子铺的蒸笼冒着白汽。"
+    },
+    {
+      "type": "say",
+      "speaker": "旁白",
+      "text": "三天,像三场大雾,散了又聚。"
+    },
+    {
+      "type": "say",
+      "speaker": "石头",
+      "text": "三天了……我到底能在这上海滩,撑多久?"
+    },
+    {
+      "type": "ending"
+    }
+  ]
+}

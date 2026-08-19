@@ -1,0 +1,32 @@
+{
+  "id": "act_01_08",
+  "commands": [
+    {
+      "type": "say",
+      "speaker": "烟纸店掌柜",
+      "text": "三条弄堂,一炷香跑完?小囡,腿脚倒快。"
+    },
+    {
+      "type": "say",
+      "speaker": "旁白",
+      "text": "你替烟纸店跑了三条弄堂,掌柜赏你一个菜馒头。"
+    },
+    {
+      "type": "say",
+      "speaker": "石头",
+      "text": "菜馒头也是馒头,揣怀里还热乎。"
+    },
+    {
+      "type": "foodChange",
+      "amount": 1,
+      "reason": "跑腿工钱"
+    },
+    {
+      "type": "advancePeriod"
+    },
+    {
+      "type": "jump",
+      "to": "act_01_09"
+    }
+  ]
+}

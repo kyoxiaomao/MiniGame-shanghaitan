@@ -1,0 +1,40 @@
+{
+  "id": "act_02_03",
+  "commands": [
+    {
+      "type": "bg",
+      "res": "bg_matou"
+    },
+    {
+      "type": "bgm",
+      "res": "bgm_matou"
+    },
+    {
+      "type": "say",
+      "speaker": "旁白",
+      "text": "江雾未散,货轮的汽笛先响了。"
+    },
+    {
+      "type": "say",
+      "speaker": "工头",
+      "text": "又是你?行,小身板倒结实。"
+    },
+    {
+      "type": "say",
+      "speaker": "旁白",
+      "text": "第二天扛包,肩上的红印慢慢变成了茧。"
+    },
+    {
+      "type": "foodChange",
+      "amount": 2,
+      "reason": "工钱换馒头"
+    },
+    {
+      "type": "advancePeriod"
+    },
+    {
+      "type": "jump",
+      "to": "act_02_05"
+    }
+  ]
+}

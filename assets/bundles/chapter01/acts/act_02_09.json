@@ -1,0 +1,46 @@
+{
+  "id": "act_02_09",
+  "commands": [
+    {
+      "type": "bg",
+      "res": "bg_muse"
+    },
+    {
+      "type": "bgm",
+      "res": "bgm_muse"
+    },
+    {
+      "type": "say",
+      "speaker": "旁白",
+      "text": "暮色又起。远处霓虹灯亮了——那是别人的上海。"
+    },
+    {
+      "type": "say",
+      "speaker": "旁白",
+      "text": "收摊的小贩挑着空担子,一步一晃往家走。"
+    },
+    {
+      "type": "say",
+      "speaker": "石头",
+      "text": "天黑了,再攥一把劲。"
+    },
+    {
+      "type": "choice",
+      "prompt": "天黑前,最后一件事——",
+      "options": [
+        {
+          "text": "帮屠户洗案板",
+          "jump": "act_02_10"
+        },
+        {
+          "text": "继续捡烟头",
+          "jump": "act_02_11"
+        },
+        {
+          "text": "回桥洞补觉",
+          "jump": "act_02_12"
+        }
+      ]
+    }
+  ]
+}

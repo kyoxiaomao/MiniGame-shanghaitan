@@ -1,0 +1,36 @@
+{
+  "id": "act_02_06",
+  "commands": [
+    {
+      "type": "say",
+      "speaker": "旁白",
+      "text": "小豆子捧着半个馒头,狼吞虎咽,眼泪吧嗒吧嗒地掉。"
+    },
+    {
+      "type": "say",
+      "speaker": "石头",
+      "text": "慢点吃,没人抢。"
+    },
+    {
+      "type": "say",
+      "speaker": "旁白",
+      "text": "他把最后一口抿在嘴里,舍不得咽。"
+    },
+    {
+      "type": "foodChange",
+      "amount": -1,
+      "reason": "分给小豆子半个"
+    },
+    {
+      "type": "setFlag",
+      "key": "kind2"
+    },
+    {
+      "type": "advancePeriod"
+    },
+    {
+      "type": "jump",
+      "to": "act_02_09"
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "id": "act_02_05",
+  "commands": [
+    {
+      "type": "bg",
+      "res": "bg_jishi"
+    },
+    {
+      "type": "bgm",
+      "res": "bgm_jishi"
+    },
+    {
+      "type": "say",
+      "speaker": "旁白",
+      "text": "午市散了,地上还飘着油纸包的香气。"
+    },
+    {
+      "type": "say",
+      "speaker": "旁白",
+      "text": "墙角,一个更小的流浪儿小豆子,饿得直哭。"
+    },
+    {
+      "type": "say",
+      "speaker": "小豆子",
+      "text": "石头哥……我,我两天没吃东西了……"
+    },
+    {
+      "type": "choice",
+      "prompt": "晌午,做什么?",
+      "options": [
+        {
+          "text": "分他半个馒头(-1)",
+          "jump": "act_02_06"
+        },
+        {
+          "text": "帮报馆送晚报",
+          "jump": "act_02_07"
+        },
+        {
+          "text": "蹲茶馆门口闻闻香气",
+          "jump": "act_02_08"
+        }
+      ]
+    }
+  ]
+}

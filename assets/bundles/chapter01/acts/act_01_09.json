@@ -1,0 +1,46 @@
+{
+  "id": "act_01_09",
+  "commands": [
+    {
+      "type": "bg",
+      "res": "bg_muse"
+    },
+    {
+      "type": "bgm",
+      "res": "bgm_muse"
+    },
+    {
+      "type": "say",
+      "speaker": "旁白",
+      "text": "收摊的收摊,归家的归家,街上人渐渐稀了。"
+    },
+    {
+      "type": "say",
+      "speaker": "旁白",
+      "text": "暮色把街口染成暗金。远处桥洞下,流浪的人们开始生火。"
+    },
+    {
+      "type": "say",
+      "speaker": "石头",
+      "text": "天黑前,还能再做一件事。"
+    },
+    {
+      "type": "choice",
+      "prompt": "天快黑了,最后一件事——",
+      "options": [
+        {
+          "text": "帮阿婆提菜篮过桥",
+          "jump": "act_01_10"
+        },
+        {
+          "text": "翻垃圾堆找吃的",
+          "jump": "act_01_11"
+        },
+        {
+          "text": "钻进桥洞早睡",
+          "jump": "act_01_12"
+        }
+      ]
+    }
+  ]
+}

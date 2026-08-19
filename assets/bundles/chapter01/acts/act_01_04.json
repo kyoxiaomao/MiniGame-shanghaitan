@@ -1,0 +1,31 @@
+{
+  "id": "act_01_04",
+  "commands": [
+    {
+      "type": "bg",
+      "res": "bg_jietou"
+    },
+    {
+      "type": "say",
+      "speaker": "旁白",
+      "text": "太阳晒在墙根,暖烘烘的。你打了个盹,梦里全是热汤面。"
+    },
+    {
+      "type": "say",
+      "speaker": "旁白",
+      "text": "醒来时,肚子叫得更响了。"
+    },
+    {
+      "type": "say",
+      "speaker": "石头",
+      "text": "觉是睡饱了,可馒头呢?"
+    },
+    {
+      "type": "advancePeriod"
+    },
+    {
+      "type": "jump",
+      "to": "act_01_05"
+    }
+  ]
+}

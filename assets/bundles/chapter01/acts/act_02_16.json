@@ -1,0 +1,36 @@
+{
+  "id": "act_02_16",
+  "commands": [
+    {
+      "type": "bg",
+      "res": "bg_qiaodong_huo"
+    },
+    {
+      "type": "bgm",
+      "res": "bgm_qiaodong_huo"
+    },
+    {
+      "type": "say",
+      "speaker": "旁白",
+      "text": "火堆旁,说书先生惊堂木一响。"
+    },
+    {
+      "type": "say",
+      "speaker": "说书先生",
+      "text": "话说岳元帅枪挑小梁王——精忠报国四个字,是刻在背上的!"
+    },
+    {
+      "type": "say",
+      "speaker": "旁白",
+      "text": "火堆边一片叫好。你摸摸空肚子,心里忽然有了点热气。"
+    },
+    {
+      "type": "setFlag",
+      "key": "night_talk"
+    },
+    {
+      "type": "jump",
+      "to": "act_02_13"
+    }
+  ]
+}

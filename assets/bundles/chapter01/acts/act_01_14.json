@@ -1,0 +1,46 @@
+{
+  "id": "act_01_14",
+  "commands": [
+    {
+      "type": "bg",
+      "res": "bg_yexiang"
+    },
+    {
+      "type": "bgm",
+      "res": "bgm_yexiang"
+    },
+    {
+      "type": "say",
+      "speaker": "旁白",
+      "text": "小豆子朝你招手,火堆边空出半块砖。"
+    },
+    {
+      "type": "say",
+      "speaker": "旁白",
+      "text": "夜色沉下来。桥洞下的篝火一堆一堆亮起,流浪的人们凑在一起取暖。"
+    },
+    {
+      "type": "say",
+      "speaker": "石头",
+      "text": "一天到头,总算有个说话的地方。"
+    },
+    {
+      "type": "choice",
+      "prompt": "入夜了,你——",
+      "options": [
+        {
+          "text": "听小豆子讲白天的见闻",
+          "jump": "act_01_15"
+        },
+        {
+          "text": "帮王老板守夜摊",
+          "jump": "act_01_16"
+        },
+        {
+          "text": "钻进稻草堆睡觉",
+          "jump": "act_01_17"
+        }
+      ]
+    }
+  ]
+}

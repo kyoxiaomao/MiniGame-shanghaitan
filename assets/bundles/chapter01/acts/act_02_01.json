@@ -1,0 +1,42 @@
+{
+  "id": "act_02_01",
+  "commands": [
+    {
+      "type": "bg",
+      "res": "bg_jietou"
+    },
+    {
+      "type": "say",
+      "speaker": "旁白",
+      "text": "天桥下,报童扯着嗓子喊当天的号外。"
+    },
+    {
+      "type": "say",
+      "speaker": "旁白",
+      "text": "第二天,天灰蒙蒙的。你数了数口袋里的馒头。"
+    },
+    {
+      "type": "say",
+      "speaker": "石头",
+      "text": "又是硬碰硬的一天。"
+    },
+    {
+      "type": "choice",
+      "prompt": "清晨,怎么谋生计?",
+      "options": [
+        {
+          "text": "当铺押棉袄(换 3 个馒头)",
+          "jump": "act_02_02"
+        },
+        {
+          "text": "码头继续扛包",
+          "jump": "act_02_03"
+        },
+        {
+          "text": "菜场捡烂菜叶",
+          "jump": "act_02_04"
+        }
+      ]
+    }
+  ]
+}

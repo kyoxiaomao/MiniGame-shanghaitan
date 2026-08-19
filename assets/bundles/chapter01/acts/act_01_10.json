@@ -1,0 +1,39 @@
+{
+  "id": "act_01_10",
+  "commands": [
+    {
+      "type": "bg",
+      "res": "bg_nongdangkou"
+    },
+    {
+      "type": "bgm",
+      "res": "bgm_nongdangkou"
+    },
+    {
+      "type": "say",
+      "speaker": "阿婆",
+      "text": "囡囡慢点走……亏得你,篮子里的鸡蛋一只没碎。"
+    },
+    {
+      "type": "say",
+      "speaker": "旁白",
+      "text": "阿婆没什么给你,只拍拍你的手背:“好囡有好报。”"
+    },
+    {
+      "type": "say",
+      "speaker": "旁白",
+      "text": "手背上那点暖意,比馒头还顶饿。"
+    },
+    {
+      "type": "setFlag",
+      "key": "kind"
+    },
+    {
+      "type": "advancePeriod"
+    },
+    {
+      "type": "jump",
+      "to": "act_01_14"
+    }
+  ]
+}

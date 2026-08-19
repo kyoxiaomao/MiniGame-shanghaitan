@@ -1,0 +1,46 @@
+{
+  "id": "act_01_05",
+  "commands": [
+    {
+      "type": "bg",
+      "res": "bg_chenghuangmiao"
+    },
+    {
+      "type": "bgm",
+      "res": "bgm_chenghuangmiao"
+    },
+    {
+      "type": "say",
+      "speaker": "旁白",
+      "text": "庙前广场,变戏法的敲着铜锣,人群挤挤挨挨。"
+    },
+    {
+      "type": "say",
+      "speaker": "旁白",
+      "text": "城隍庙前人声鼎沸。说书先生一拍醒木,满场喝彩。"
+    },
+    {
+      "type": "say",
+      "speaker": "石头",
+      "text": "晌午了,得寻点正经事做。"
+    },
+    {
+      "type": "choice",
+      "prompt": "晌午,做什么?",
+      "options": [
+        {
+          "text": "挤进去听说书(免费)",
+          "jump": "act_01_06"
+        },
+        {
+          "text": "举着破碗讨钱",
+          "jump": "act_01_07"
+        },
+        {
+          "text": "帮烟纸店跑腿送货",
+          "jump": "act_01_08"
+        }
+      ]
+    }
+  ]
+}

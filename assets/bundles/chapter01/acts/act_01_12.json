@@ -1,0 +1,35 @@
+{
+  "id": "act_01_12",
+  "commands": [
+    {
+      "type": "bg",
+      "res": "bg_yexiang"
+    },
+    {
+      "type": "bgm",
+      "res": "bgm_yexiang"
+    },
+    {
+      "type": "say",
+      "speaker": "旁白",
+      "text": "桥洞里横七竖八,都是和你一样的人。"
+    },
+    {
+      "type": "say",
+      "speaker": "旁白",
+      "text": "你抱紧膝盖,在桥洞里缩成一团。省下力气,也是活法。"
+    },
+    {
+      "type": "say",
+      "speaker": "旁白",
+      "text": "江风呜呜地灌,你把头埋进膝盖。"
+    },
+    {
+      "type": "advancePeriod"
+    },
+    {
+      "type": "jump",
+      "to": "act_01_14"
+    }
+  ]
+}
