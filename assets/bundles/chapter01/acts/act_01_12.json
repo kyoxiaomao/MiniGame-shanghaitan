@@ -3,7 +3,7 @@
   "commands": [
     {
       "type": "bg",
-      "res": "bg_yexiang"
+      "res": "bg_qiaodong_huo"
     },
     {
       "type": "bgm",
@@ -12,17 +12,20 @@
     {
       "type": "say",
       "speaker": "旁白",
-      "text": "桥洞里横七竖八,都是和你一样的人。"
+      "text": "桥洞里横七竖八,都是和你一样的人。",
+      "voice": "audio/dialogue/act_01_12_0"
     },
     {
       "type": "say",
       "speaker": "旁白",
-      "text": "你抱紧膝盖,在桥洞里缩成一团。省下力气,也是活法。"
+      "text": "你抱紧膝盖,在桥洞里缩成一团。省下力气,也是活法。",
+      "voice": "audio/dialogue/act_01_12_1"
     },
     {
       "type": "say",
       "speaker": "旁白",
-      "text": "江风呜呜地灌,你把头埋进膝盖。"
+      "text": "江风呜呜地灌,你把头埋进膝盖。",
+      "voice": "audio/dialogue/act_01_12_2"
     },
     {
       "type": "advancePeriod"

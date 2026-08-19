@@ -2,19 +2,26 @@
   "id": "act_01_08",
   "commands": [
     {
+      "type": "bg",
+      "res": "bg_nongdangkou"
+    },
+    {
       "type": "say",
       "speaker": "烟纸店掌柜",
-      "text": "三条弄堂,一炷香跑完?小囡,腿脚倒快。"
+      "text": "三条弄堂,一炷香跑完?小囡,腿脚倒快。",
+      "voice": "audio/dialogue/act_01_08_0"
     },
     {
       "type": "say",
       "speaker": "旁白",
-      "text": "你替烟纸店跑了三条弄堂,掌柜赏你一个菜馒头。"
+      "text": "你替烟纸店跑了三条弄堂,掌柜赏你一个菜馒头。",
+      "voice": "audio/dialogue/act_01_08_1"
     },
     {
       "type": "say",
       "speaker": "石头",
-      "text": "菜馒头也是馒头,揣怀里还热乎。"
+      "text": "菜馒头也是馒头,揣怀里还热乎。",
+      "voice": "audio/dialogue/act_01_08_2"
     },
     {
       "type": "foodChange",

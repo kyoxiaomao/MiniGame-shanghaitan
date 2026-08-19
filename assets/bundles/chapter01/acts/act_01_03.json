@@ -12,17 +12,20 @@
     {
       "type": "say",
       "speaker": "旁白",
-      "text": "天蒙蒙亮,行人还稀,烟屁股最好捡。"
+      "text": "天蒙蒙亮,行人还稀,烟屁股最好捡。",
+      "voice": "audio/dialogue/act_01_03_0"
     },
     {
       "type": "say",
       "speaker": "旁白",
-      "text": "你猫着腰,沿街翻捡烟屁股。一上午串了三十多个,卖给烟纸店。"
+      "text": "你猫着腰,沿街翻捡烟屁股。一上午串了三十多个,卖给烟纸店。",
+      "voice": "audio/dialogue/act_01_03_1"
     },
     {
       "type": "say",
       "speaker": "烟纸店掌柜",
-      "text": "烟丝是潮的,本该压价……看你小囡可怜,一个馒头,拿去。"
+      "text": "烟丝是潮的,本该压价……看你小囡可怜,一个馒头,拿去。",
+      "voice": "audio/dialogue/act_01_03_2"
     },
     {
       "type": "foodChange",

@@ -4,17 +4,20 @@
     {
       "type": "say",
       "speaker": "旁白",
-      "text": "你说书听得入迷。散场时,茶客们闲聊——"
+      "text": "你说书听得入迷。散场时,茶客们闲聊——",
+      "voice": "audio/dialogue/act_01_06_0"
     },
     {
       "type": "say",
       "speaker": "茶客",
-      "text": "听说闸北王家包子铺,正缺个老实的小学徒……"
+      "text": "听说闸北王家包子铺,正缺个老实的小学徒……",
+      "voice": "audio/dialogue/act_01_06_1"
     },
     {
       "type": "say",
       "speaker": "旁白",
-      "text": "你把“包子铺”三个字,牢牢记在了心里。"
+      "text": "你把“包子铺”三个字,牢牢记在了心里。",
+      "voice": "audio/dialogue/act_01_06_2"
     },
     {
       "type": "setFlag",

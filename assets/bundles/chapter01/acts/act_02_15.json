@@ -12,7 +12,8 @@
     {
       "type": "say",
       "speaker": "小豆子",
-      "text": "石头哥……我就吃半个,明天我帮你捡烟头,捡来的都归你!"
+      "text": "石头哥……我就吃半个,明天我帮你捡烟头,捡来的都归你!",
+      "voice": "audio/dialogue/act_02_15_0"
     },
     {
       "type": "foodChange",
@@ -22,12 +23,14 @@
     {
       "type": "say",
       "speaker": "旁白",
-      "text": "半个馒头掰成两半,他一半,你一半。夜里好像也没那么冷了。"
+      "text": "半个馒头掰成两半,他一半,你一半。夜里好像也没那么冷了。",
+      "voice": "audio/dialogue/act_02_15_1"
     },
     {
       "type": "say",
       "speaker": "石头",
-      "text": "说话算话,明天烟头归我。"
+      "text": "说话算话,明天烟头归我。",
+      "voice": "audio/dialogue/act_02_15_2"
     },
     {
       "type": "setFlag",

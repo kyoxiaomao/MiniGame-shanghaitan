@@ -2,19 +2,26 @@
   "id": "act_02_10",
   "commands": [
     {
+      "type": "bg",
+      "res": "bg_jishi"
+    },
+    {
       "type": "say",
       "speaker": "屠户",
-      "text": "案板刮干净,油水下脚随你舀!"
+      "text": "案板刮干净,油水下脚随你舀!",
+      "voice": "audio/dialogue/act_02_10_0"
     },
     {
       "type": "say",
       "speaker": "旁白",
-      "text": "你刮下一碗油汪汪的下脚料,香得直眯眼。"
+      "text": "你刮下一碗油汪汪的下脚料,香得直眯眼。",
+      "voice": "audio/dialogue/act_02_10_1"
     },
     {
       "type": "say",
       "speaker": "石头",
-      "text": "油水下脚浇在菜叶上,就是荤腥。"
+      "text": "油水下脚浇在菜叶上,就是荤腥。",
+      "voice": "audio/dialogue/act_02_10_2"
     },
     {
       "type": "foodChange",

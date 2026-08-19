@@ -8,17 +8,20 @@
     {
       "type": "say",
       "speaker": "旁白",
-      "text": "天桥下,报童扯着嗓子喊当天的号外。"
+      "text": "天桥下,报童扯着嗓子喊当天的号外。",
+      "voice": "audio/dialogue/act_02_01_0"
     },
     {
       "type": "say",
       "speaker": "旁白",
-      "text": "第二天,天灰蒙蒙的。你数了数口袋里的馒头。"
+      "text": "第二天,天灰蒙蒙的。你数了数口袋里的馒头。",
+      "voice": "audio/dialogue/act_02_01_1"
     },
     {
       "type": "say",
       "speaker": "石头",
-      "text": "又是硬碰硬的一天。"
+      "text": "又是硬碰硬的一天。",
+      "voice": "audio/dialogue/act_02_01_2"
     },
     {
       "type": "choice",

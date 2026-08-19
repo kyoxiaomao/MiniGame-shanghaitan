@@ -12,17 +12,20 @@
     {
       "type": "say",
       "speaker": "朝奉",
-      "text": "破棉袄一件,作价三个馒头钱。爱当不当。"
+      "text": "破棉袄一件,作价三个馒头钱。爱当不当。",
+      "voice": "audio/dialogue/act_02_02_0"
     },
     {
       "type": "say",
       "speaker": "旁白",
-      "text": "棉袄换成了馒头。这个冬天,会更冷。"
+      "text": "棉袄换成了馒头。这个冬天,会更冷。",
+      "voice": "audio/dialogue/act_02_02_1"
     },
     {
       "type": "say",
       "speaker": "石头",
-      "text": "棉袄没了,馒头有了……这买卖,说不清亏不亏。"
+      "text": "棉袄没了,馒头有了……这买卖,说不清亏不亏。",
+      "voice": "audio/dialogue/act_02_02_2"
     },
     {
       "type": "foodChange",

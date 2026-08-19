@@ -12,17 +12,20 @@
     {
       "type": "say",
       "speaker": "旁白",
-      "text": "第三天清晨。闸北的晨雾里,包子铺的蒸笼冒着白汽。"
+      "text": "第三天清晨。闸北的晨雾里,包子铺的蒸笼冒着白汽。",
+      "voice": "audio/dialogue/act_03_01_0"
     },
     {
       "type": "say",
       "speaker": "旁白",
-      "text": "三天,像三场大雾,散了又聚。"
+      "text": "三天,像三场大雾,散了又聚。",
+      "voice": "audio/dialogue/act_03_01_1"
     },
     {
       "type": "say",
       "speaker": "石头",
-      "text": "三天了……我到底能在这上海滩,撑多久?"
+      "text": "三天了……我到底能在这上海滩,撑多久?",
+      "voice": "audio/dialogue/act_03_01_2"
     },
     {
       "type": "ending"

@@ -12,17 +12,20 @@
     {
       "type": "say",
       "speaker": "旁白",
-      "text": "饭馆后巷,泔水桶一只挨着一只。"
+      "text": "饭馆后巷,泔水桶一只挨着一只。",
+      "voice": "audio/dialogue/act_01_11_0"
     },
     {
       "type": "say",
       "speaker": "旁白",
-      "text": "你在饭馆后巷翻出半个冷饭团,吹了吹土,吞了下去。"
+      "text": "你在饭馆后巷翻出半个冷饭团,吹了吹土,吞了下去。",
+      "voice": "audio/dialogue/act_01_11_1"
     },
     {
       "type": "say",
       "speaker": "石头",
-      "text": "半个饭团,也是老天爷赏的。"
+      "text": "半个饭团,也是老天爷赏的。",
+      "voice": "audio/dialogue/act_01_11_2"
     },
     {
       "type": "foodChange",

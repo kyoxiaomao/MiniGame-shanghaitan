@@ -4,17 +4,20 @@
     {
       "type": "say",
       "speaker": "旁白",
-      "text": "破碗一举,头一低,喉咙发紧。"
+      "text": "破碗一举,头一低,喉咙发紧。",
+      "voice": "audio/dialogue/act_01_07_0"
     },
     {
       "type": "say",
       "speaker": "老先生",
-      "text": "小囡,拿去吧,买个馒头。"
+      "text": "小囡,拿去吧,买个馒头。",
+      "voice": "audio/dialogue/act_01_07_1"
     },
     {
       "type": "say",
       "speaker": "旁白",
-      "text": "一枚铜板落进破碗,叮当一响。"
+      "text": "一枚铜板落进破碗,叮当一响。",
+      "voice": "audio/dialogue/act_01_07_2"
     },
     {
       "type": "foodChange",

@@ -3,7 +3,7 @@
   "commands": [
     {
       "type": "bg",
-      "res": "bg_yexiang"
+      "res": "bg_qiaodong_huo"
     },
     {
       "type": "bgm",
@@ -12,12 +12,14 @@
     {
       "type": "say",
       "speaker": "旁白",
-      "text": "第二夜。你把馒头数了三遍,才敢闭上眼。"
+      "text": "第二夜。你把馒头数了三遍,才敢闭上眼。",
+      "voice": "audio/dialogue/act_02_13_0"
     },
     {
       "type": "say",
       "speaker": "旁白",
-      "text": "数来数去,日子就在指缝里漏。"
+      "text": "数来数去,日子就在指缝里漏。",
+      "voice": "audio/dialogue/act_02_13_1"
     },
     {
       "type": "dayEnd",

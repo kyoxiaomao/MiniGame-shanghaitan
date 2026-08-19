@@ -1,3 +1,5 @@
+import { AudioManager } from '../../core/AudioManager';
+import { GameConfig } from '../../config/GameConfig';
 import { StoryCommandType } from '../../config/StoryCommandType';
 import { cmdStr, StoryContext } from '../StoryContext';
 import { IStoryCommand } from './ICommand';
@@ -9,8 +11,10 @@ export class SayCommand implements IStoryCommand {
     enter(ctx: StoryContext, _advance: () => void): void {
         const speaker = cmdStr(ctx.command, 'speaker', '旁白');
         const text = cmdStr(ctx.command, 'text');
+        const voice = cmdStr(ctx.command, 'voice');
         const sys = ctx.command['sys'] === true;
         ctx.log('say', (speaker === '旁白' ? '' : speaker + ':') + text.slice(0, 18) + (text.length > 18 ? '…' : ''));
+        if (voice) AudioManager.playVoice(voice, { bundle: GameConfig.CHAPTER_BUNDLE });
         ctx.ui.actor.showBySpeaker(speaker);
         ctx.ui.dialog.show(speaker, text, sys);
     }
@@ -20,5 +24,6 @@ export class SayCommand implements IStoryCommand {
     }
 
     exit(): void {
+        AudioManager.stopVoice();
     }
 }

@@ -11,6 +11,14 @@ export interface BgmOptions {
     volume?: number;
 }
 
+/** 对白语音选项 */
+export interface VoiceOptions {
+    /** 语音所在 Bundle(章节对白语音) */
+    bundle?: string;
+    /** 语音播放期间 BGM 压低到该比例(0~1,缺省 0.3) */
+    duckVolume?: number;
+}
+
 /**
  * 全局音频管理: BGM 经 resources 加载后由常驻 AudioSource 循环播放, 跨场景不断歌。
  * GAME_HIDE 暂停 / GAME_SHOW 恢复; 移动端浏览器自动播放被拦截时, 首次触摸兜底恢复。
@@ -18,12 +26,14 @@ export interface BgmOptions {
  */
 export class AudioManager {
     private static source: AudioSource | null = null;
+    private static voiceSource: AudioSource | null = null;
     private static clipCache = new Map<string, AudioClip>();
     private static currentBgm = '';
     private static currentVolume = 1;
     private static pausedByHide = false;
     private static muted = false;
     private static inited = false;
+    private static ducking = false;
 
     /** 启动界面与主场景各调用一次, 重复调用无副作用 */
     static init(): void {
@@ -88,6 +98,59 @@ export class AudioManager {
             this.source.stop();
             this.source.clip = null;
         }
+    }
+
+    /** 播放对白语音; 会先停上一句并压低 BGM, 播完自动恢复。res 不含扩展名 */
+    static playVoice(res: string, opts?: VoiceOptions): void {
+        if (this.muted) return;
+        this.stopVoice();
+        this.loadClip(res, opts?.bundle)
+            .then(clip => {
+                const src = this.ensureVoiceSource();
+                src.clip = clip;
+                src.volume = GameConfig.VOICE_VOLUME;
+                src.play();
+                this.duckBgm(opts?.duckVolume ?? GameConfig.VOICE_DUCK_VOLUME);
+                src.node.once(AudioSource.ENDED, () => this.unduckBgm());
+            })
+            .catch(err => console.warn('[AudioManager] 语音加载失败:', res, err));
+    }
+
+    /** 立即停止语音并恢复 BGM 音量 */
+    static stopVoice(): void {
+        if (this.voiceSource) {
+            this.voiceSource.stop();
+            this.voiceSource.clip = null;
+        }
+        this.unduckBgm();
+    }
+
+    private static duckBgm(ratio: number): void {
+        this.ducking = true;
+        if (this.source && this.currentBgm) {
+            this.source.volume = GameConfig.BGM_VOLUME * this.currentVolume * ratio;
+        }
+    }
+
+    private static unduckBgm(): void {
+        if (!this.ducking) return;
+        this.ducking = false;
+        if (this.source && this.currentBgm) {
+            this.source.volume = GameConfig.BGM_VOLUME * this.currentVolume;
+        }
+    }
+
+    private static ensureVoiceSource(): AudioSource {
+        if (this.voiceSource && isValid(this.voiceSource.node)) return this.voiceSource;
+        const scene = director.getScene();
+        if (!scene) throw new Error('场景未就绪, 无法创建音频常驻节点');
+        const node = new Node('AudioVoice');
+        scene.addChild(node);
+        director.addPersistRootNode(node);
+        const src = node.addComponent(AudioSource);
+        src.playOnAwake = false;
+        this.voiceSource = src;
+        return src;
     }
 
     static get playingBgm(): string {

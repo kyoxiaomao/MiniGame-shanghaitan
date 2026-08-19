@@ -3,7 +3,7 @@
   "commands": [
     {
       "type": "bg",
-      "res": "bg_yexiang"
+      "res": "bg_qiaodong_huo"
     },
     {
       "type": "bgm",
@@ -12,17 +12,20 @@
     {
       "type": "say",
       "speaker": "旁白",
-      "text": "小豆子朝你招手,火堆边空出半块砖。"
+      "text": "小豆子朝你招手,火堆边空出半块砖。",
+      "voice": "audio/dialogue/act_01_14_0"
     },
     {
       "type": "say",
       "speaker": "旁白",
-      "text": "夜色沉下来。桥洞下的篝火一堆一堆亮起,流浪的人们凑在一起取暖。"
+      "text": "夜色沉下来。桥洞下的篝火一堆一堆亮起,流浪的人们凑在一起取暖。",
+      "voice": "audio/dialogue/act_01_14_1"
     },
     {
       "type": "say",
       "speaker": "石头",
-      "text": "一天到头,总算有个说话的地方。"
+      "text": "一天到头,总算有个说话的地方。",
+      "voice": "audio/dialogue/act_01_14_2"
     },
     {
       "type": "choice",

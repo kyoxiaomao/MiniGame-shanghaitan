@@ -12,17 +12,20 @@
     {
       "type": "say",
       "speaker": "旁白",
-      "text": "火堆旁,说书先生惊堂木一响。"
+      "text": "火堆旁,说书先生惊堂木一响。",
+      "voice": "audio/dialogue/act_02_16_0"
     },
     {
       "type": "say",
       "speaker": "说书先生",
-      "text": "话说岳元帅枪挑小梁王——精忠报国四个字,是刻在背上的!"
+      "text": "话说岳元帅枪挑小梁王——精忠报国四个字,是刻在背上的!",
+      "voice": "audio/dialogue/act_02_16_1"
     },
     {
       "type": "say",
       "speaker": "旁白",
-      "text": "火堆边一片叫好。你摸摸空肚子,心里忽然有了点热气。"
+      "text": "火堆边一片叫好。你摸摸空肚子,心里忽然有了点热气。",
+      "voice": "audio/dialogue/act_02_16_2"
     },
     {
       "type": "setFlag",

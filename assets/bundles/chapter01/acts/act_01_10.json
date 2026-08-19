@@ -12,17 +12,20 @@
     {
       "type": "say",
       "speaker": "阿婆",
-      "text": "囡囡慢点走……亏得你,篮子里的鸡蛋一只没碎。"
+      "text": "囡囡慢点走……亏得你,篮子里的鸡蛋一只没碎。",
+      "voice": "audio/dialogue/act_01_10_0"
     },
     {
       "type": "say",
       "speaker": "旁白",
-      "text": "阿婆没什么给你,只拍拍你的手背:“好囡有好报。”"
+      "text": "阿婆没什么给你,只拍拍你的手背:“好囡有好报。”",
+      "voice": "audio/dialogue/act_01_10_1"
     },
     {
       "type": "say",
       "speaker": "旁白",
-      "text": "手背上那点暖意,比馒头还顶饿。"
+      "text": "手背上那点暖意,比馒头还顶饿。",
+      "voice": "audio/dialogue/act_01_10_2"
     },
     {
       "type": "setFlag",

@@ -12,17 +12,20 @@
     {
       "type": "say",
       "speaker": "小豆子",
-      "text": "石头哥!今天码头卸的是洋面,一袋足有半人高,扛包的爷叔们排队领签子!"
+      "text": "石头哥!今天码头卸的是洋面,一袋足有半人高,扛包的爷叔们排队领签子!",
+      "voice": "audio/dialogue/act_01_15_0"
     },
     {
       "type": "say",
       "speaker": "旁白",
-      "text": "火光里,孩子们眼睛发亮。你听着听着,竟忘了饿。"
+      "text": "火光里,孩子们眼睛发亮。你听着听着,竟忘了饿。",
+      "voice": "audio/dialogue/act_01_15_1"
     },
     {
       "type": "say",
       "speaker": "石头",
-      "text": "扛包……等我再长两年个头。"
+      "text": "扛包……等我再长两年个头。",
+      "voice": "audio/dialogue/act_01_15_2"
     },
     {
       "type": "setFlag",

@@ -12,12 +12,14 @@
     {
       "type": "say",
       "speaker": "旁白",
-      "text": "夜摊的煤油灯,在风里一晃一晃。"
+      "text": "夜摊的煤油灯,在风里一晃一晃。",
+      "voice": "audio/dialogue/act_01_16_0"
     },
     {
       "type": "say",
       "speaker": "王老板",
-      "text": "小囡,帮我看住摊子,收了摊,给你半个馒头当工钱。"
+      "text": "小囡,帮我看住摊子,收了摊,给你半个馒头当工钱。",
+      "voice": "audio/dialogue/act_01_16_1"
     },
     {
       "type": "foodChange",
@@ -27,7 +29,8 @@
     {
       "type": "say",
       "speaker": "旁白",
-      "text": "夜风冷,手心里那半个馒头却是热的。"
+      "text": "夜风冷,手心里那半个馒头却是热的。",
+      "voice": "audio/dialogue/act_01_16_2"
     },
     {
       "type": "jump",

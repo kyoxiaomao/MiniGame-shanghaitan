@@ -22,3 +22,11 @@ node_modules/
 # WebStorm
 #//////////////////////////
 .idea/
+
+#//////////////////////////
+# TRAE 工作区与本地备份
+#//////////////////////////
+.trae/
+.trae-html-share-packages/
+tools/asset_backup_*/
+tools/bgm_backup_*/

@@ -11,6 +11,10 @@ export class GameConfig {
     static readonly TITLE_BGM = 'audio/bgm_title';
     /** BGM 音量(0~1) */
     static readonly BGM_VOLUME = 0.6;
+    /** 对白语音音量(0~1) */
+    static readonly VOICE_VOLUME = 1;
+    /** 语音播放期间 BGM 压低比例 */
+    static readonly VOICE_DUCK_VOLUME = 0.3;
     /** BGM 静音偏好存储键 */
     static readonly MUTE_KEY = 'shanghaitan_muted';
 

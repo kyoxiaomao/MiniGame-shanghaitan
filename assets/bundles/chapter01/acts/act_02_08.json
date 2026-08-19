@@ -2,19 +2,26 @@
   "id": "act_02_08",
   "commands": [
     {
-      "type": "say",
-      "speaker": "旁白",
-      "text": "茶馆门口,伙计拎着长嘴铜壶穿堂。"
+      "type": "bg",
+      "res": "bg_chenghuangmiao"
     },
     {
       "type": "say",
       "speaker": "旁白",
-      "text": "肉包子的香气勾得肚子疼。你咽了咽口水,默默走开。"
+      "text": "茶馆门口,伙计拎着长嘴铜壶穿堂。",
+      "voice": "audio/dialogue/act_02_08_0"
+    },
+    {
+      "type": "say",
+      "speaker": "旁白",
+      "text": "肉包子的香气勾得肚子疼。你咽了咽口水,默默走开。",
+      "voice": "audio/dialogue/act_02_08_1"
     },
     {
       "type": "say",
       "speaker": "石头",
-      "text": "闻饱了,就走吧。"
+      "text": "闻饱了,就走吧。",
+      "voice": "audio/dialogue/act_02_08_2"
     },
     {
       "type": "advancePeriod"

@@ -12,17 +12,20 @@
     {
       "type": "say",
       "speaker": "旁白",
-      "text": "江雾未散,货轮的汽笛先响了。"
+      "text": "江雾未散,货轮的汽笛先响了。",
+      "voice": "audio/dialogue/act_02_03_0"
     },
     {
       "type": "say",
       "speaker": "工头",
-      "text": "又是你?行,小身板倒结实。"
+      "text": "又是你?行,小身板倒结实。",
+      "voice": "audio/dialogue/act_02_03_1"
     },
     {
       "type": "say",
       "speaker": "旁白",
-      "text": "第二天扛包,肩上的红印慢慢变成了茧。"
+      "text": "第二天扛包,肩上的红印慢慢变成了茧。",
+      "voice": "audio/dialogue/act_02_03_2"
     },
     {
       "type": "foodChange",

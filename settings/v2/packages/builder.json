@@ -12,7 +12,7 @@
             }
           },
           "miniGame": {
-            "configMode": "overwrite",
+            "configMode": "fallback",
             "overwriteSettings": {
               "alipay-mini-game": {
                 "compressionType": "merge_dep",
@@ -51,7 +51,7 @@
                 "isRemote": false
               },
               "wechatgame": {
-                "compressionType": "merge_dep",
+                "compressionType": "subpackage",
                 "isRemote": false
               },
               "link-sure": {

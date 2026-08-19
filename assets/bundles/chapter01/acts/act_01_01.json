@@ -12,17 +12,20 @@
     {
       "type": "say",
       "speaker": "旁白",
-      "text": "一九四七年,深秋,上海滩。"
+      "text": "一九四七年,深秋,上海滩。",
+      "voice": "audio/dialogue/act_01_01_0"
     },
     {
       "type": "say",
       "speaker": "旁白",
-      "text": "寒风卷着报童的吆喝声灌进弄堂。你裹紧单衣,肚子咕噜噜地响。"
+      "text": "寒风卷着报童的吆喝声灌进弄堂。你裹紧单衣,肚子咕噜噜地响。",
+      "voice": "audio/dialogue/act_01_01_1"
     },
     {
       "type": "say",
       "speaker": "石头",
-      "text": "今天,得弄到吃的。"
+      "text": "今天,得弄到吃的。",
+      "voice": "audio/dialogue/act_01_01_2"
     },
     {
       "type": "say",

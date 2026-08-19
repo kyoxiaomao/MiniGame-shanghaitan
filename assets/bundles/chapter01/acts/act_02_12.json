@@ -3,7 +3,7 @@
   "commands": [
     {
       "type": "bg",
-      "res": "bg_yexiang"
+      "res": "bg_qiaodong_huo"
     },
     {
       "type": "bgm",
@@ -12,17 +12,20 @@
     {
       "type": "say",
       "speaker": "旁白",
-      "text": "桥洞今晚格外静,只有江水拍岸。"
+      "text": "桥洞今晚格外静,只有江水拍岸。",
+      "voice": "audio/dialogue/act_02_12_0"
     },
     {
       "type": "say",
       "speaker": "旁白",
-      "text": "早睡早起,省一顿是一顿。"
+      "text": "早睡早起,省一顿是一顿。",
+      "voice": "audio/dialogue/act_02_12_1"
     },
     {
       "type": "say",
       "speaker": "石头",
-      "text": "省一顿,就多撑一天。"
+      "text": "省一顿,就多撑一天。",
+      "voice": "audio/dialogue/act_02_12_2"
     },
     {
       "type": "advancePeriod"

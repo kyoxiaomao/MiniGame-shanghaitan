@@ -12,17 +12,20 @@
     {
       "type": "say",
       "speaker": "旁白",
-      "text": "暮色又起。远处霓虹灯亮了——那是别人的上海。"
+      "text": "暮色又起。远处霓虹灯亮了——那是别人的上海。",
+      "voice": "audio/dialogue/act_02_09_0"
     },
     {
       "type": "say",
       "speaker": "旁白",
-      "text": "收摊的小贩挑着空担子,一步一晃往家走。"
+      "text": "收摊的小贩挑着空担子,一步一晃往家走。",
+      "voice": "audio/dialogue/act_02_09_1"
     },
     {
       "type": "say",
       "speaker": "石头",
-      "text": "天黑了,再攥一把劲。"
+      "text": "天黑了,再攥一把劲。",
+      "voice": "audio/dialogue/act_02_09_2"
     },
     {
       "type": "choice",

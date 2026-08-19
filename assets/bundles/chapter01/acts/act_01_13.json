@@ -3,7 +3,7 @@
   "commands": [
     {
       "type": "bg",
-      "res": "bg_yexiang"
+      "res": "bg_qiaodong_huo"
     },
     {
       "type": "bgm",
@@ -12,12 +12,14 @@
     {
       "type": "say",
       "speaker": "旁白",
-      "text": "夜深了。桥洞外,黄浦江上汽笛呜咽。"
+      "text": "夜深了。桥洞外,黄浦江上汽笛呜咽。",
+      "voice": "audio/dialogue/act_01_13_0"
     },
     {
       "type": "say",
       "speaker": "旁白",
-      "text": "火一堆堆熄了,只剩月色和江声。"
+      "text": "火一堆堆熄了,只剩月色和江声。",
+      "voice": "audio/dialogue/act_01_13_1"
     },
     {
       "type": "dayEnd",

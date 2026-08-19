@@ -12,17 +12,20 @@
     {
       "type": "say",
       "speaker": "旁白",
-      "text": "菜场打烊,烂菜叶堆成小山。"
+      "text": "菜场打烊,烂菜叶堆成小山。",
+      "voice": "audio/dialogue/act_02_04_0"
     },
     {
       "type": "say",
       "speaker": "旁白",
-      "text": "菜场收摊,你捡了一兜黄菜叶,蹲在墙角煮了半锅。"
+      "text": "菜场收摊,你捡了一兜黄菜叶,蹲在墙角煮了半锅。",
+      "voice": "audio/dialogue/act_02_04_1"
     },
     {
       "type": "say",
       "speaker": "石头",
-      "text": "菜叶煮一煮,也能哄哄肚子。"
+      "text": "菜叶煮一煮,也能哄哄肚子。",
+      "voice": "audio/dialogue/act_02_04_2"
     },
     {
       "type": "foodChange",

@@ -8,17 +8,20 @@
     {
       "type": "say",
       "speaker": "旁白",
-      "text": "太阳晒在墙根,暖烘烘的。你打了个盹,梦里全是热汤面。"
+      "text": "太阳晒在墙根,暖烘烘的。你打了个盹,梦里全是热汤面。",
+      "voice": "audio/dialogue/act_01_04_0"
     },
     {
       "type": "say",
       "speaker": "旁白",
-      "text": "醒来时,肚子叫得更响了。"
+      "text": "醒来时,肚子叫得更响了。",
+      "voice": "audio/dialogue/act_01_04_1"
     },
     {
       "type": "say",
       "speaker": "石头",
-      "text": "觉是睡饱了,可馒头呢?"
+      "text": "觉是睡饱了,可馒头呢?",
+      "voice": "audio/dialogue/act_01_04_2"
     },
     {
       "type": "advancePeriod"

@@ -12,22 +12,26 @@
     {
       "type": "say",
       "speaker": "旁白",
-      "text": "码头上号子声震天,麻袋摞得比人还高。"
+      "text": "码头上号子声震天,麻袋摞得比人还高。",
+      "voice": "audio/dialogue/act_01_02_0"
     },
     {
       "type": "say",
       "speaker": "工头",
-      "text": "小瘪三,也想扛包?麻袋角搭把手,赏你俩杂合馒头!"
+      "text": "小瘪三,也想扛包?麻袋角搭把手,赏你俩杂合馒头!",
+      "voice": "audio/dialogue/act_01_02_1"
     },
     {
       "type": "say",
       "speaker": "旁白",
-      "text": "你咬牙扛了三趟最沉的。肩头压出红印,手心磨得发烫。"
+      "text": "你咬牙扛了三趟最沉的。肩头压出红印,手心磨得发烫。",
+      "voice": "audio/dialogue/act_01_02_2"
     },
     {
       "type": "say",
       "speaker": "石头",
-      "text": "俩馒头,今晚有着落了。"
+      "text": "俩馒头,今晚有着落了。",
+      "voice": "audio/dialogue/act_01_02_3"
     },
     {
       "type": "foodChange",

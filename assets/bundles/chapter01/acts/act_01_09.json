@@ -12,17 +12,20 @@
     {
       "type": "say",
       "speaker": "旁白",
-      "text": "收摊的收摊,归家的归家,街上人渐渐稀了。"
+      "text": "收摊的收摊,归家的归家,街上人渐渐稀了。",
+      "voice": "audio/dialogue/act_01_09_0"
     },
     {
       "type": "say",
       "speaker": "旁白",
-      "text": "暮色把街口染成暗金。远处桥洞下,流浪的人们开始生火。"
+      "text": "暮色把街口染成暗金。远处桥洞下,流浪的人们开始生火。",
+      "voice": "audio/dialogue/act_01_09_1"
     },
     {
       "type": "say",
       "speaker": "石头",
-      "text": "天黑前,还能再做一件事。"
+      "text": "天黑前,还能再做一件事。",
+      "voice": "audio/dialogue/act_01_09_2"
     },
     {
       "type": "choice",

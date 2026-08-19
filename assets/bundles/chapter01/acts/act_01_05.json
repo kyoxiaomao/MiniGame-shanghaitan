@@ -12,17 +12,20 @@
     {
       "type": "say",
       "speaker": "旁白",
-      "text": "庙前广场,变戏法的敲着铜锣,人群挤挤挨挨。"
+      "text": "庙前广场,变戏法的敲着铜锣,人群挤挤挨挨。",
+      "voice": "audio/dialogue/act_01_05_0"
     },
     {
       "type": "say",
       "speaker": "旁白",
-      "text": "城隍庙前人声鼎沸。说书先生一拍醒木,满场喝彩。"
+      "text": "城隍庙前人声鼎沸。说书先生一拍醒木,满场喝彩。",
+      "voice": "audio/dialogue/act_01_05_1"
     },
     {
       "type": "say",
       "speaker": "石头",
-      "text": "晌午了,得寻点正经事做。"
+      "text": "晌午了,得寻点正经事做。",
+      "voice": "audio/dialogue/act_01_05_2"
     },
     {
       "type": "choice",

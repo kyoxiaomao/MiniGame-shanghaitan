@@ -12,17 +12,20 @@
     {
       "type": "say",
       "speaker": "旁白",
-      "text": "天一擦黑,烟屁股倒多起来。"
+      "text": "天一擦黑,烟屁股倒多起来。",
+      "voice": "audio/dialogue/act_02_11_0"
     },
     {
       "type": "say",
       "speaker": "旁白",
-      "text": "又是三十多个烟屁股。烟纸店掌柜都认得你了。"
+      "text": "又是三十多个烟屁股。烟纸店掌柜都认得你了。",
+      "voice": "audio/dialogue/act_02_11_1"
     },
     {
       "type": "say",
       "speaker": "烟纸店掌柜",
-      "text": "挑烟丝要挑金黄的,卷出来的烟才卖得动。"
+      "text": "挑烟丝要挑金黄的,卷出来的烟才卖得动。",
+      "voice": "audio/dialogue/act_02_11_2"
     },
     {
       "type": "foodChange",

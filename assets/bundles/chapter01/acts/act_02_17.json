@@ -12,17 +12,20 @@
     {
       "type": "say",
       "speaker": "旁白",
-      "text": "稻草窸窣,你把自己埋得更深些。"
+      "text": "稻草窸窣,你把自己埋得更深些。",
+      "voice": "audio/dialogue/act_02_17_0"
     },
     {
       "type": "say",
       "speaker": "旁白",
-      "text": "梦里,馒头铺的蒸笼一屉一屉,白汽腾腾,直冒到天上去。"
+      "text": "梦里,馒头铺的蒸笼一屉一屉,白汽腾腾,直冒到天上去。",
+      "voice": "audio/dialogue/act_02_17_1"
     },
     {
       "type": "say",
       "speaker": "石头",
-      "text": "白汽啊白汽,别散那么快。"
+      "text": "白汽啊白汽,别散那么快。",
+      "voice": "audio/dialogue/act_02_17_2"
     },
     {
       "type": "jump",

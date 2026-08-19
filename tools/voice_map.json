@@ -1,0 +1,20 @@
+{
+  "_comment": "角色 -> edge-tts 音色映射。voice 为空表示该角色不配音。改音色后重跑 gen_dialogue_audio.py 会自动重生成该角色全部语音。",
+  "proxy": "http://127.0.0.1:7890",
+  "default_voice": "zh-CN-YunjianNeural",
+  "voices": {
+    "旁白": "zh-CN-YunjianNeural",
+    "石头": "zh-CN-YunxiNeural",
+    "小豆子": "zh-CN-XiaoyiNeural",
+    "烟纸店掌柜": "zh-CN-YunyangNeural",
+    "工头": "zh-CN-YunjianNeural",
+    "玩法": "",
+    "茶客": "zh-CN-shaanxi-XiaoniNeural",
+    "老先生": "zh-CN-shaanxi-XiaoniNeural",
+    "阿婆": "zh-CN-liaoning-XiaobeiNeural",
+    "王老板": "zh-CN-YunyangNeural",
+    "朝奉": "zh-CN-YunyangNeural",
+    "屠户": "zh-CN-YunjianNeural",
+    "说书先生": "zh-CN-YunjianNeural"
+  }
+}

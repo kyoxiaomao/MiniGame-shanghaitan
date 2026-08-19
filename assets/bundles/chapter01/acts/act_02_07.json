@@ -4,17 +4,20 @@
     {
       "type": "say",
       "speaker": "旁白",
-      "text": "晚报一摞,油墨味呛鼻子。"
+      "text": "晚报一摞,油墨味呛鼻子。",
+      "voice": "audio/dialogue/act_02_07_0"
     },
     {
       "type": "say",
       "speaker": "旁白",
-      "text": "你抱着一摞晚报一路小跑,报馆账房赏了一个铜板。"
+      "text": "你抱着一摞晚报一路小跑,报馆账房赏了一个铜板。",
+      "voice": "audio/dialogue/act_02_07_1"
     },
     {
       "type": "say",
       "speaker": "石头",
-      "text": "一个铜板两个铜板,馒头就是这么来的。"
+      "text": "一个铜板两个铜板,馒头就是这么来的。",
+      "voice": "audio/dialogue/act_02_07_2"
     },
     {
       "type": "foodChange",

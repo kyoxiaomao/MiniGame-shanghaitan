@@ -4,17 +4,20 @@
     {
       "type": "say",
       "speaker": "旁白",
-      "text": "小豆子捧着半个馒头,狼吞虎咽,眼泪吧嗒吧嗒地掉。"
+      "text": "小豆子捧着半个馒头,狼吞虎咽,眼泪吧嗒吧嗒地掉。",
+      "voice": "audio/dialogue/act_02_06_0"
     },
     {
       "type": "say",
       "speaker": "石头",
-      "text": "慢点吃,没人抢。"
+      "text": "慢点吃,没人抢。",
+      "voice": "audio/dialogue/act_02_06_1"
     },
     {
       "type": "say",
       "speaker": "旁白",
-      "text": "他把最后一口抿在嘴里,舍不得咽。"
+      "text": "他把最后一口抿在嘴里,舍不得咽。",
+      "voice": "audio/dialogue/act_02_06_2"
     },
     {
       "type": "foodChange",
